@@ -1,0 +1,12 @@
+/* Small visual corrections kept separate from the compact base stylesheet. */
+#preview:not([hidden]) { display: block; }
+
+.health-tip { display: flex; gap: 11px; margin-top: 15px; padding: 13px; background: #f3f8e7; border: 1px solid #dceabd; border-radius: 9px; }
+.health-tip > span { color: #6f9516; font-size: 17px; }
+.health-tip p { font: 9px 'DM Mono'; letter-spacing: .8px; color: #668230; margin: 1px 0 5px; }
+.health-tip h3 { font-size: 12px; margin: 0 0 4px; }
+.health-tip div div { font-size: 11px; line-height: 1.55; color: #476047; }
+
+.symptom-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.symptom-heading .hint { margin: 12px 0 0; }
+#clearSymptoms { border: 0; background: transparent; color: #275f5d; padding: 5px 0; font: 600 11px Manrope; text-decoration: underline; cursor: pointer; white-space: nowrap; }
